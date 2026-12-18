@@ -1,0 +1,24 @@
+# 依赖
+node_modules/
+dist/
+dist-ssr/
+
+# 私钥与敏感信息（启动时会自动重新生成）
+backend/keys/jueseMiyao.json
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+
+# 日志与编辑器文件
+*.log
+logs/
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
